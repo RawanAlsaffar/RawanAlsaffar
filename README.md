@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**RawanAlsaffar/RawanAlsaffar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m passionate about **Data Science, Machine Learning, and Artificial Intelligence**, with a strong interest in building intelligent systems that solve real-world problems.
 
-Here are some ideas to get you started:
+## 🔬 Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Data Science
+* Machine Learning
+* Artificial Intelligence
+* Data Analysis & Visualization
+* Computer Vision
+
+## 🛠️ Tools & Technologies
+
+* **Programming:** Python
+* **Machine Learning & CV:** YOLO, CNN
+* **Data Analysis:** Pandas, NumPy
+* **Visualization & BI:** Power BI
+* **Other:** Computer Vision, Data Processing
+
+## 🚀 Projects
+
+### 🚗 Traffic Accident Detection System
+
+Developed during the **Tuwaiq Acaademy -> Bootcamp**.
+
+* Built a system to **monitor and detect traffic accidents and road potholes**.
+* Used **YOLOv11n-based object detection** to analyze accident presence, severity, and risk level.
+* Implemented both **hardware and software integration** for real-world monitoring.
+
+### 🧍 Fall & Inactivity Detection System
+
+Developed during my **Co-op Training at KACST**.
+
+* Designed a system to **detect human falls and inactivity** using computer vision + CNN.
+* Integrated **fall detection with facial recognition** to identify individuals.
+* Focused on improving **safety monitoring using AI and real-time analysis**.
+
+## 📊 Currently Exploring
+
+* Advanced Machine Learning
+* Computer Vision Applications
+* AI-driven Data Analysis
+
+---
+
+⭐ Always interested in collaborating on **AI, Machine Learning, and Data Science projects**.
+
